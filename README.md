@@ -1,0 +1,1 @@
+# wild-observer-assets
